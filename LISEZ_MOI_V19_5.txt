@@ -1,0 +1,9 @@
+QualPack V19.5
+
+Corrections intégrées :
+- Import Excel : lecture explicite de la feuille IMPORT_APP
+- Import Excel : prise en charge des en-têtes en ligne 5 (range: 4) pour le template Qualpack_Template_Officiel_V3.xlsx
+- Import Excel : repli automatique sur lecture standard si aucune donnée n'est trouvée en ligne 5
+- PDF : fiabilisation de generatePDFV2 avec try/catch
+- PWA : nouveau cache service worker qualpack-v19-5
+- PWA : ajout de pdf-v2.js, lignes.js et des assets branding PDF dans le cache applicatif

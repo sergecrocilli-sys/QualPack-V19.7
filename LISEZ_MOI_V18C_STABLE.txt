@@ -1,0 +1,12 @@
+Version stable reconstruite depuis V16
+
+Objectif :
+- conserver une base qui fonctionne
+- garder la synchronisation pesées / détecteurs
+- garder l’ajout opérateur local
+- renforcer la visibilité du champ Nouvel opérateur
+- conserver l’envoi direct vers Supabase pour operateurs
+
+Si l’opérateur ne remonte toujours pas :
+1. vérifier la requête POST /operateurs dans Network
+2. vérifier les policies RLS de la table operateurs

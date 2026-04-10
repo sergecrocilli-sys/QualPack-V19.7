@@ -1,0 +1,10 @@
+Pourquoi les fichiers .js ne s'ouvrent pas ?
+Sous Windows, un double-clic sur un fichier .js lance souvent Windows Script Host.
+Ce n'est pas un éditeur.
+
+Pour modifier un fichier JavaScript :
+- clic droit > Ouvrir avec > Bloc-notes / Notepad / VS Code
+ou
+- ouvre le dossier dans VS Code
+
+Pour tester l'application, évite le double-clic sur les .js.

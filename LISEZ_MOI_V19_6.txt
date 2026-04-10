@@ -1,0 +1,7 @@
+QualPack V19.6
+
+- Ecran DETECTEUR : le choix de la ligne pré-remplit automatiquement le détecteur associé.
+- Le champ détecteur reste modifiable manuellement.
+- L'import Excel mémorise aussi le lien ligne -> détecteur.
+- Fallback prévu si la colonne detecteur n'existe pas encore dans la table produits côté Supabase.
+- Cache PWA incrémenté en V19.6.
